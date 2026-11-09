@@ -1,11 +1,15 @@
-**[Read the book](https://korczis.github.io/kompendium-epistemicke-anihilace/)**
+<img src="https://github.com/korczis/kompendium-epistemicke-anihilace/raw/main/static/img/mark.svg" width="40" alt="">
 
-- [[Home]]
-- [[Chapters]]
-- [[Technique Catalogue|Technique-Catalogue]]
-- [[Cases]]
-- [[Provenance]]
-- [[Building]]
+**[📖 Číst knihu](https://korczis.github.io/kompendium-epistemicke-anihilace/)**
+
+- [[Domů|Home]]
+- [[Kapitoly]]
+- [[Katalog technik|Katalog-technik]]
+- [[Případy]]
+- [[Provenience]]
+- [[Sestavení]]
 - [[Licence]]
 
-[References](https://korczis.github.io/kompendium-epistemicke-anihilace/references/) · [Repository](https://github.com/korczis/kompendium-epistemicke-anihilace)
+[🎨 Galerie](https://korczis.github.io/kompendium-epistemicke-anihilace/galerie/)
+[📚 Reference](https://korczis.github.io/kompendium-epistemicke-anihilace/references/)
+[💻 Repozitář](https://github.com/korczis/kompendium-epistemicke-anihilace)

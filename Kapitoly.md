@@ -1,10 +1,10 @@
-# Chapters
+# Kapitoly
 
-Every section of the book with its page count. Titles link to the published site; the counts are measured from `content/` when the wiki is generated.
+Všechny oddíly knihy s počtem stránek. Názvy vedou na web; počty se měří z `content/` při generování wiki.
 
-## Numbered chapters
+## Číslované kapitoly
 
-| Section | Pages | Description |
+| Oddíl | Stránek | Popis |
 |---|---:|---|
 | [01. Předmluva](https://korczis.github.io/kompendium-epistemicke-anihilace/kompendium/01-predmluva/) | 6 | Úvodní sekce kompendia: účel taxonomie, cílová skupina, etické aspekty a metodika práce s materiálem. |
 | [Základy manipulace](https://korczis.github.io/kompendium-epistemicke-anihilace/kompendium/01-zaklady-manipulace/) | 0 | Vstupní brána do studia epistemické manipulace — propedeutický most mezi předmluvou, etickým rámcem a operativní taxonomií. Zde se ustanovuje pojmový aparát, axiomy a hraniční kritéria, která rozhodují, co ještě je legit |
@@ -28,9 +28,9 @@ Every section of the book with its page count. Titles link to the published site
 | [7. Teoretické a metakonceptuální reflexe](https://korczis.github.io/kompendium-epistemicke-anihilace/kompendium/07-teoreticke-reflexe/) | 60 | Sekce 07 — filozofické, sociologické a empirické rámce epistemické a kognitivní anihilace. Foucault, Adorno, Sloterdijk, Habermas, Goldman, Fricker, Lyotard, Baudrillard, Derrida a empirická literatura epistemického trau |
 | [08. Přílohy](https://korczis.github.io/kompendium-epistemicke-anihilace/kompendium/08-prilohy/) | 8 | Doplňkové referenční materiály — bibliografie, master rejstřík technik, bilingvní index pojmů, diagnostické nástroje, etický kodex, klasifikační schéma a notační konvence. |
 
-## Thematic collections
+## Tematické kolekce
 
-| Section | Pages | Description |
+| Oddíl | Stránek | Popis |
 |---|---:|---|
 | [AIAD Integration & EA detection](https://korczis.github.io/kompendium-epistemicke-anihilace/kompendium/aiad-integration/) | 25 | Integrace AIAD agentů Prismatic platformy s kompendium EA taxonomií — jak Color Teams, strategické a doménové agenti detekují a zpracovávají epistemické útoky. |
 | [Case Studies — anonymizovane pripadove studie](https://korczis.github.io/kompendium-epistemicke-anihilace/kompendium/case-studies/) | 80 | 80+ anonymizovanych klinickych pripadu epistemicke a kognitivni anihilace napric domenami: akademie, kulty, partnerske vztahy, organizacni cult, online radikalizace. |

@@ -1,6 +1,18 @@
-# Technique catalogue
+# Katalog technik
 
-513 entries of the EA taxonomy (`content/kompendium/techniques/`), grouped by family. Each entry on the site carries its mechanism, detection markers and cross-links.
+513 hesel taxonomie EA (`content/kompendium/techniques/`) podle rodin. Každé heslo na webu obsahuje mechanismus, detekční markery a vazby na související pojmy.
+
+| Rodina | Hesel |
+|---|---:|
+| [EA-1](#ea-1-32) | 32 |
+| [EA-2](#ea-2-51) | 51 |
+| [EA-3](#ea-3-30) | 30 |
+| [EA-4](#ea-4-41) | 41 |
+| [EA-5](#ea-5-188) | 188 |
+| [EA-6](#ea-6-51) | 51 |
+| [EA-7](#ea-7-30) | 30 |
+| [EA-8](#ea-8-30) | 30 |
+| [EA-9](#ea-9-60) | 60 |
 
 ## EA-1 (32)
 

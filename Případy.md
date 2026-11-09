@@ -1,8 +1,8 @@
-# Cases
+# Případy
 
-## Case studies (anonymised)
+## Kazuistiky (anonymizované)
 
-[Section on the site](https://korczis.github.io/kompendium-epistemicke-anihilace/kompendium/case-studies/), 80 pages.
+[Oddíl na webu](https://korczis.github.io/kompendium-epistemicke-anihilace/kompendium/case-studies/), 80 stránek.
 
 - [Pripad 01-akademicka-supervize-totalizace: Akademicka supervize — totalizace](https://korczis.github.io/kompendium-epistemicke-anihilace/kompendium/case-studies/01-akademicka-supervize-totalizace/)
 - [Pripad 02-doktorat-trojan-horse: Doktoratovy trojsky kun](https://korczis.github.io/kompendium-epistemicke-anihilace/kompendium/case-studies/02-doktorat-trojan-horse/)
@@ -85,9 +85,9 @@
 - [Pripad 79-discord-server-cult: Discord server cult](https://korczis.github.io/kompendium-epistemicke-anihilace/kompendium/case-studies/79-discord-server-cult/)
 - [Pripad 80-subreddit-cult: Subreddit cult](https://korczis.github.io/kompendium-epistemicke-anihilace/kompendium/case-studies/80-subreddit-cult/)
 
-## Historical cases
+## Historické případy
 
-[Section on the site](https://korczis.github.io/kompendium-epistemicke-anihilace/kompendium/historical-cases/), 40 pages.
+[Oddíl na webu](https://korczis.github.io/kompendium-epistemicke-anihilace/kompendium/historical-cases/), 40 stránek.
 
 - [1-stalinist-show-trials](https://korczis.github.io/kompendium-epistemicke-anihilace/kompendium/historical-cases/1-stalinist-show-trials/)
 - [2-maoist-cultural-revolution](https://korczis.github.io/kompendium-epistemicke-anihilace/kompendium/historical-cases/2-maoist-cultural-revolution/)

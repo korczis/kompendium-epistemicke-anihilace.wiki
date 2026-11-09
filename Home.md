@@ -1,41 +1,56 @@
+<div align="center">
+
+<a href="https://korczis.github.io/kompendium-epistemicke-anihilace/"><img src="https://github.com/korczis/kompendium-epistemicke-anihilace/raw/main/static/img/rozpad.gif" alt="Animace: síť pojmů, která se v putujícím ohnisku rozpadá a mimo něj znovu skládá." width="100%"></a>
+
 # Kompendium epistemické a kognitivní anihilace
 
-![Banner](https://github.com/korczis/kompendium-epistemicke-anihilace/raw/main/static/img/banner.png)
+**Defenzivní taxonomie jevů, které systematicky rozkládají schopnost člověka poznávat.**
 
-A Czech-language book by Tomas Korcak: a **defensive taxonomy** of the phenomena that
-systematically erode a person's ability to know, weigh information and keep a coherent picture
-of reality. For every phenomenon it gives the mechanism at the level of structure, detection
-markers, the clinical frame, and the way to defence and recovery.
+**[📖 Číst knihu](https://korczis.github.io/kompendium-epistemicke-anihilace/)** · **[🎨 Galerie](https://korczis.github.io/kompendium-epistemicke-anihilace/galerie/)** · **[📚 Reference](https://korczis.github.io/kompendium-epistemicke-anihilace/references/)** · **[💻 Repozitář](https://github.com/korczis/kompendium-epistemicke-anihilace)**
 
-**Read the book: <https://korczis.github.io/kompendium-epistemicke-anihilace/>**
+</div>
 
-| | |
-|---|---|
-| Book pages | 1587 |
-| Technique entries (EA taxonomy) | 513 |
-| Glossary entries | 245 |
-| Cited references | 296 |
+---
 
-Counts are measured from the repository when this wiki is generated
-(`scripts/build-wiki.py`).
+## Kniha v číslech
 
-## Start here
+| 📄 Stránek knihy | 🧬 Technik | 🗂️ Případů | 📘 Hesel glosáře | 📚 Citovaných pramenů |
+|:-:|:-:|:-:|:-:|:-:|
+| **1587** | **513** | **120** | **245** | **296** |
 
-1. [Předmluva (preface)](https://korczis.github.io/kompendium-epistemicke-anihilace/kompendium/01-predmluva/): purpose, audience, ethics, how to use the book.
-2. [Etické aspekty](https://korczis.github.io/kompendium-epistemicke-anihilace/kompendium/01-predmluva/eticke-aspekty/): dual-use knowledge and the binding guidelines.
-3. [Obsah kompendia](https://korczis.github.io/kompendium-epistemicke-anihilace/kompendium/): the full table of contents.
+<sub>Změřeno z repozitáře při generování wiki (`scripts/build-wiki.py`), revize `6fd4e0e`.</sub>
 
-## Wiki pages
+## O čem kniha je
 
-- [[Chapters]]: every section with page counts.
-- [[Technique Catalogue|Technique-Catalogue]]: all EA-X.Y.Z entries by family.
-- [[Cases]]: anonymised case studies and historical cases.
-- [[Provenance]]: where the book came from and how it was recovered.
-- [[Building]]: build, check and contribute.
-- [[Licence]]: CC BY-NC-SA 4.0 for the text, MIT for the code.
+Epistemická anihilace neznamená, že člověku někdo vnutí jednu lež. Znamená, že se postupně
+rozpadnou nástroje, kterými lež od pravdy rozlišuje: důvěra ve vlastní vnímání a paměť,
+schopnost vážit důkazy, význam slov, lidé, se kterými si realitu ověřuje, a nakonec i
+schopnost přemýšlet o vlastním myšlení.
 
-## Who it is for
+Kompendium tyto jevy třídí do ucelené taxonomie a u každého popisuje mechanismus na úrovni
+struktury, detekční markery, klinický rámec a cestu k obraně a zotavení.
 
-Qualified readers: psychiatrists, psychologists, therapists, investigators, philosophers and
-researchers in the cognitive sciences. It is not an operational manual, a diagnostic instrument
-or a substitute for professional care.
+> [!IMPORTANT]
+> Kniha je pro kvalifikované čtenáře: psychiatry, psychology, terapeuty, vyšetřovatele,
+> filozofy a výzkumníky kognitivních věd. Není to operativní manuál, diagnostický nástroj ani
+> náhrada odborné péče.
+
+## Kde začít
+
+| Krok | Stránka | Proč |
+|:-:|---|---|
+| 1 | [Předmluva](https://korczis.github.io/kompendium-epistemicke-anihilace/kompendium/01-predmluva/) | účel, pro koho je kniha, jak s ní pracovat |
+| 2 | [Etické aspekty](https://korczis.github.io/kompendium-epistemicke-anihilace/kompendium/01-predmluva/eticke-aspekty/) | poznání s dvojím užitím a závazné zásady |
+| 3 | [Úvod do epistemické anihilace](https://korczis.github.io/kompendium-epistemicke-anihilace/kompendium/02-uvod/) | definice, historický kontext, teorie |
+| 4 | [Obsah kompendia](https://korczis.github.io/kompendium-epistemicke-anihilace/kompendium/) | celá struktura knihy |
+
+## Průvodce na wiki
+
+| | Stránka | Obsah |
+|:-:|---|---|
+| 📖 | [[Kapitoly]] | všechny oddíly s počtem stránek |
+| 🧬 | [[Katalog technik\|Katalog-technik]] | hesla EA-X.Y.Z podle rodin |
+| 🗂️ | [[Případy]] | kazuistiky a historické případy |
+| 🧭 | [[Provenience]] | odkud kniha pochází a jak se vyvíjela |
+| 🛠️ | [[Sestavení]] | jak web sestavit a přispět |
+| ⚖️ | [[Licence]] | CC BY-NC-SA 4.0 pro text, MIT pro kód |
