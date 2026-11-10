@@ -10,6 +10,8 @@
 - [[Sestavení]]
 - [[Licence]]
 
+[🕸️ Mapa knihy](https://korczis.github.io/kompendium-epistemicke-anihilace/mapa/)
+[📈 Stav knihy](https://korczis.github.io/kompendium-epistemicke-anihilace/stav/)
 [🎨 Galerie](https://korczis.github.io/kompendium-epistemicke-anihilace/galerie/)
 [📚 Reference](https://korczis.github.io/kompendium-epistemicke-anihilace/references/)
 [💻 Repozitář](https://github.com/korczis/kompendium-epistemicke-anihilace)

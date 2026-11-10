@@ -6,7 +6,7 @@
 
 **Defenzivní taxonomie jevů, které systematicky rozkládají schopnost člověka poznávat.**
 
-**[📖 Číst knihu](https://korczis.github.io/kompendium-epistemicke-anihilace/)** · **[🎨 Galerie](https://korczis.github.io/kompendium-epistemicke-anihilace/galerie/)** · **[📚 Reference](https://korczis.github.io/kompendium-epistemicke-anihilace/references/)** · **[💻 Repozitář](https://github.com/korczis/kompendium-epistemicke-anihilace)**
+**[📖 Číst knihu](https://korczis.github.io/kompendium-epistemicke-anihilace/)** · **[🕸️ Mapa](https://korczis.github.io/kompendium-epistemicke-anihilace/mapa/)** · **[📈 Stav](https://korczis.github.io/kompendium-epistemicke-anihilace/stav/)** · **[🎨 Galerie](https://korczis.github.io/kompendium-epistemicke-anihilace/galerie/)** · **[📚 Reference](https://korczis.github.io/kompendium-epistemicke-anihilace/references/)** · **[💻 Repozitář](https://github.com/korczis/kompendium-epistemicke-anihilace)**
 
 </div>
 
@@ -16,9 +16,16 @@
 
 | 📄 Stránek knihy | 🧬 Technik | 🗂️ Případů | 📘 Hesel glosáře | 📚 Citovaných pramenů |
 |:-:|:-:|:-:|:-:|:-:|
-| **1587** | **513** | **120** | **245** | **296** |
+| **1587** | **513** | **120** | **245** | **433** |
 
-<sub>Změřeno z repozitáře při generování wiki (`scripts/build-wiki.py`), revize `6fd4e0e`.</sub>
+<sub>Změřeno z repozitáře při generování wiki (`scripts/build-wiki.py`), revize `11759f3`.</sub>
+
+## Mapa a stav knihy
+
+| [Mapa knihy](https://korczis.github.io/kompendium-epistemicke-anihilace/mapa/) | [Stav knihy](https://korczis.github.io/kompendium-epistemicke-anihilace/stav/) |
+|:-:|:-:|
+| <a href="https://korczis.github.io/kompendium-epistemicke-anihilace/mapa/"><img src="https://github.com/korczis/kompendium-epistemicke-anihilace/raw/main/static/img/mapa-knihy.png" alt="Mapa knihy" width="100%"></a> | <a href="https://korczis.github.io/kompendium-epistemicke-anihilace/stav/"><img src="https://github.com/korczis/kompendium-epistemicke-anihilace/raw/main/static/img/stav-knihy.png" alt="Stav knihy" width="100%"></a> |
+| síť odkazů mezi oddíly, štítky a okolí každé stránky | rozsah, provázanost a co ještě čeká |
 
 ## O čem kniha je
 
@@ -53,4 +60,4 @@ struktury, detekční markery, klinický rámec a cestu k obraně a zotavení.
 | 🗂️ | [[Případy]] | kazuistiky a historické případy |
 | 🧭 | [[Provenience]] | odkud kniha pochází a jak se vyvíjela |
 | 🛠️ | [[Sestavení]] | jak web sestavit a přispět |
-| ⚖️ | [[Licence]] | CC BY-NC-SA 4.0 pro text, MIT pro kód |
+| ⚖️ | [[Licence]] | General Honest License v1.0 |
