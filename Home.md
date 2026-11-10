@@ -6,7 +6,7 @@
 
 **Defenzivní taxonomie jevů, které systematicky rozkládají schopnost člověka poznávat.**
 
-**[📖 Číst knihu](https://korczis.github.io/kompendium-epistemicke-anihilace/)** · **[🕸️ Mapa](https://korczis.github.io/kompendium-epistemicke-anihilace/mapa/)** · **[📈 Stav](https://korczis.github.io/kompendium-epistemicke-anihilace/stav/)** · **[🎨 Galerie](https://korczis.github.io/kompendium-epistemicke-anihilace/galerie/)** · **[📚 Reference](https://korczis.github.io/kompendium-epistemicke-anihilace/references/)** · **[💻 Repozitář](https://github.com/korczis/kompendium-epistemicke-anihilace)**
+**[📖 Číst knihu](https://korczis.github.io/kompendium-epistemicke-anihilace/)** · **[🕸️ Mapa](https://korczis.github.io/kompendium-epistemicke-anihilace/mapa/)** · **[🔥 Matice](https://korczis.github.io/kompendium-epistemicke-anihilace/matice/)** · **[📈 Stav](https://korczis.github.io/kompendium-epistemicke-anihilace/stav/)** · **[🎨 Galerie](https://korczis.github.io/kompendium-epistemicke-anihilace/galerie/)** · **[📚 Reference](https://korczis.github.io/kompendium-epistemicke-anihilace/references/)** · **[💻 Repozitář](https://github.com/korczis/kompendium-epistemicke-anihilace)**
 
 </div>
 
@@ -16,9 +16,9 @@
 
 | 📄 Stránek knihy | 🧬 Technik | 🗂️ Případů | 📘 Hesel glosáře | 📚 Citovaných pramenů |
 |:-:|:-:|:-:|:-:|:-:|
-| **1587** | **513** | **120** | **245** | **433** |
+| **1587** | **512** | **120** | **283** | **715** |
 
-<sub>Změřeno z repozitáře při generování wiki (`scripts/build-wiki.py`), revize `11759f3`.</sub>
+<sub>Změřeno z repozitáře při generování wiki (`scripts/build-wiki.py`), revize `003e75e5`.</sub>
 
 ## Mapa a stav knihy
 

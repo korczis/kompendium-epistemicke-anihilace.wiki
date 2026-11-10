@@ -11,6 +11,7 @@
 - [[Licence]]
 
 [🕸️ Mapa knihy](https://korczis.github.io/kompendium-epistemicke-anihilace/mapa/)
+[🔥 Případy × techniky](https://korczis.github.io/kompendium-epistemicke-anihilace/matice/)
 [📈 Stav knihy](https://korczis.github.io/kompendium-epistemicke-anihilace/stav/)
 [🎨 Galerie](https://korczis.github.io/kompendium-epistemicke-anihilace/galerie/)
 [📚 Reference](https://korczis.github.io/kompendium-epistemicke-anihilace/references/)
