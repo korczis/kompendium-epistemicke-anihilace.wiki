@@ -16,9 +16,9 @@
 
 | 📄 Stránek knihy | 🧬 Technik | 🗂️ Případů | 📘 Hesel glosáře | 📚 Citovaných pramenů |
 |:-:|:-:|:-:|:-:|:-:|
-| **1587** | **512** | **120** | **283** | **715** |
+| **1577** | **502** | **120** | **283** | **3367** |
 
-<sub>Změřeno z repozitáře při generování wiki (`scripts/build-wiki.py`), revize `003e75e5`.</sub>
+<sub>Změřeno z repozitáře při generování wiki (`scripts/build-wiki.py`), revize `f1b7489f`.</sub>
 
 ## Mapa a stav knihy
 
